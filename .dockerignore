@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.ipynb_checkpoints/
+__MACOSX/
+airflow/logs/*
+warehouse/
+data/
+old_code_version/

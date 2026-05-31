@@ -1,0 +1,5 @@
+duckdb>=1.1,<2
+pandas>=2.2,<3
+pyarrow>=17,<23
+s3fs>=2024.6
+openpyxl>=3.1

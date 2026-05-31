@@ -1,0 +1,21 @@
+[2026-05-29T14:58:21.682+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-05-29T14:58:21.725+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airflow_etl_scheduler.build_fact_sales manual__2026-05-29T14:57:05.986536+00:00 [queued]>
+[2026-05-29T14:58:21.744+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airflow_etl_scheduler.build_fact_sales manual__2026-05-29T14:57:05.986536+00:00 [queued]>
+[2026-05-29T14:58:21.745+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2026-05-29T14:58:21.764+0000] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): build_fact_sales> on 2026-05-29 14:57:05.986536+00:00
+[2026-05-29T14:58:21.777+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', '***_etl_scheduler', 'build_fact_sales', 'manual__2026-05-29T14:57:05.986536+00:00', '--job-id', '17', '--raw', '--subdir', 'DAGS_FOLDER/***_etl_scheduler.py', '--cfg-path', '/tmp/tmp4pn1rlfu']
+[2026-05-29T14:58:21.781+0000] {standard_task_runner.py:105} INFO - Job 17: Subtask build_fact_sales
+[2026-05-29T14:58:21.782+0000] {logging_mixin.py:190} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=884) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-05-29T14:58:21.784+0000] {standard_task_runner.py:72} INFO - Started process 888 to run task
+[2026-05-29T14:58:21.858+0000] {task_command.py:467} INFO - Running <TaskInstance: airflow_etl_scheduler.build_fact_sales manual__2026-05-29T14:57:05.986536+00:00 [running]> on host 3faebb62c372
+[2026-05-29T14:58:21.980+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='jinheng' AIRFLOW_CTX_DAG_ID='***_etl_scheduler' AIRFLOW_CTX_TASK_ID='build_fact_sales' AIRFLOW_CTX_EXECUTION_DATE='2026-05-29T14:57:05.986536+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-29T14:57:05.986536+00:00'
+[2026-05-29T14:58:21.982+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-05-29T14:58:22.016+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-05-29T14:58:22.018+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'set -euo pipefail\ncd "/opt/***/ETL_pipeline_***_scheduled/silver_to_gold"\npython "processing_tables/processing_fact_sales.py"']
+[2026-05-29T14:58:22.030+0000] {subprocess.py:99} INFO - Output:
+[2026-05-29T14:58:35.834+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-05-29T14:58:35.895+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-05-29T14:58:35.898+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=***_etl_scheduler, task_id=build_fact_sales, run_id=manual__2026-05-29T14:57:05.986536+00:00, execution_date=20260529T145705, start_date=20260529T145821, end_date=20260529T145835
+[2026-05-29T14:58:35.978+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-05-29T14:58:36.047+0000] {taskinstance.py:3901} INFO - 4 downstream tasks scheduled from follow-on schedule check
+[2026-05-29T14:58:36.051+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
